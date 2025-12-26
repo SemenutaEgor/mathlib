@@ -7,5 +7,5 @@ namespace mathlib
     int mul(int, int) noexcept;
     int divide(int, int, int *) noexcept;
     int pow(int, int) noexcept;
-    int fact(int) noexcept;
+    bool fact(int, long long*) noexcept;
 }
